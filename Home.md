@@ -18,13 +18,15 @@ For example, since we are gonna add a sword, I will add following entry after **
 
 `["Sword", "sword_rapier", "Rapier", "A thin long bladed sword.", "Cut", "Items/ui_icons", "21,17", "15,15", "180", "0", "4", "", "", "weapon_sword_rapier_strike", "weapon_sword_rapier_strike_fx", "weapon_sword_rapier_cooldown", "2", "5", "", "", "0"],`
 
-Notice that unlike **Long Sword**, my newly added weapon does not have _windup _and _downstrike _animations - I specifically removed them since for they are not relevant for a fast Rapier. 
+Notice that unlike **Long Sword**, my newly added weapon does not have _windup_ and _downstrike_ _animations - I specifically removed them since for they are not relevant for a fast Rapier. 
 
 ### 2. Preparing texture/sprite sheet
 
 * Unpack XNBExtract somewhere
 * Copy files _atlas__0.xnb, atlas__1.xnb and atlas__2.xnb_ from **..\Chasm\Content\textures\packed\**
-* Open each of the sheets in your favourite graphical software suite
+  into `Packed` folder where XNB tool is
+* Run `UnPackFiles.bat`
+* Go to `UnPacked` and open each of the sheets in your favourite graphical software suite
 
 ### 3. Locating sample frames on sprite sheet
 
